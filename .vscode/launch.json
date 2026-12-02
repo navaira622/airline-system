@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug web site",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/server.exe",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/mingw64/bin/gdb.exe",
+            "preLaunchTask": "build web server",
+            "externalConsole": false,
+            "setupCommands": [ { "text": "-enable-pretty-printing", "ignoreFailures": true } ],
+            "serverReadyAction": {
+                "pattern": "http://localhost:8080",
+                "uriFormat": "http://localhost:8080",
+                "action": "openExternally"
+            }
+        },
+        {
+            "name": "Debug console program",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/airline.exe",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/mingw64/bin/gdb.exe",
+            "preLaunchTask": "build console program",
+            "externalConsole": true
+        }
+    ]
+}

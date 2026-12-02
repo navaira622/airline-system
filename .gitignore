@@ -1,0 +1,14 @@
+*.exe
+*.o
+airline
+run_tests
+.vscode/ipch/
+# live data that must never be committed: real accounts (password hashes), history, backups
+data/staff.txt
+data/audit.log
+data/meta.txt
+data/*.bak
+data/*.tmp
+data/manifest_*.txt
+data/occupancy_report.txt
+data/revenue_report.txt

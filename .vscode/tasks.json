@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build web server",
+            "type": "shell",
+            "command": "g++ -std=c++17 -g -Iinclude server/web_server.cpp src/*.cpp -o server.exe -lws2_32",
+            "problemMatcher": ["$gcc"],
+            "group": "build",
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "build console program",
+            "type": "shell",
+            "command": "g++ -std=c++17 -g -Iinclude main.cpp src/*.cpp -o airline.exe",
+            "problemMatcher": ["$gcc"],
+            "group": "build",
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "run web site",
+            "type": "shell",
+            "command": "g++ -std=c++17 -g -Iinclude server/web_server.cpp src/*.cpp -o server.exe -lws2_32; if ($?) { Start-Process http://localhost:8080; .\\server.exe }",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"],
+            "presentation": { "reveal": "always", "panel": "shared", "focus": true }
+        },
+        {
+            "label": "build and run project",
+            "type": "shell",
+            "command": "g++ -std=c++17 -g -Iinclude main.cpp src/*.cpp -o airline.exe; if ($?) { .\\airline.exe }",
+            "problemMatcher": ["$gcc"],
+            "presentation": { "reveal": "always", "panel": "shared", "focus": true }
+        }
+    ]
+}

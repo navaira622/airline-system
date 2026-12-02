@@ -1,0 +1,3 @@
+# C,flightId,bookingId,name,cnic,class,seat,checkedIn,boarded,checkInOrder,fare,owner
+# W,flightId,bookingId,name,cnic,class,owner   (waiting list, front first)
+C,PK-101,B001,Hamza,3740550010526,1,1,1,1,1,18000,
