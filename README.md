@@ -58,7 +58,6 @@ make e2e     end-to-end: drives the real program as admin, agent and gate agent 
              on Windows use Git Bash). Uses a temporary folder, never your real data.
 make check   both
 ```
-Details and the manual scenario table: `docs/test_plan.md`. Report: `docs/report.md`. Guide and viva answers: `docs/PROJECT_GUIDE.md`.
 
 ## Data files (`data/`)
 `flights.txt`, `passengers.txt`, `meta.txt` (next booking number), `staff.txt` (accounts, password *hashes* only),
